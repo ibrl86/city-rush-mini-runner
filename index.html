@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>City Rush - Mini Runner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>City Rush</h1>
+    <p id="score">Scor: 0</p>
+    <canvas id="game" width="480" height="640" aria-label="City Rush game"></canvas>
+    <div class="controls">
+      <button id="startBtn">Start</button>
+      <button id="restartBtn" style="display:none">Restart</button>
+    </div>
+    <div class="char-select">
+      <p class="label">Alege personaj:</p>
+      <div class="chars">
+        <button class="char-thumb" data-idx="0" aria-label="Skater">
+          <canvas width="72" height="72" data-canvas="0"></canvas>
+          <div class="name">Skater</div>
+        </button>
+        <button class="char-thumb" data-idx="1" aria-label="Runner">
+          <canvas width="72" height="72" data-canvas="1"></canvas>
+          <div class="name">Runner</div>
+        </button>
+        <button class="char-thumb" data-idx="2" aria-label="Biker">
+          <canvas width="72" height="72" data-canvas="2"></canvas>
+          <div class="name">Biker</div>
+        </button>
+      </div>
+    </div>
+    <p class="instructions">Folosește ← și → pentru a schimba pista, ↑ sau Space pentru a sări. Colectează monede.</p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
